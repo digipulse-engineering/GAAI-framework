@@ -1,3 +1,10 @@
+[![Project Status: Unsupported](https://www.repostatus.org/badges/latest/unsupported.svg)](https://www.repostatus.org/#unsupported)
+
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> GAAI Framework was an early experiment. It gets no fixes and no support, and parts of it (including the daemon) may no longer work.
+> It is separate from the GAAI products I build today.
+
 ![Version](https://img.shields.io/badge/version-2.49.0-blue)
 ![License: ELv2](https://img.shields.io/badge/license-ELv2-green)
 ![Stack](https://img.shields.io/badge/stack-bash%20%2B%20md%20%2B%20yaml%20%2B%20python%20%2B%20node-orange)
